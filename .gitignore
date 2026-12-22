@@ -1,0 +1,33 @@
+# Private by default. Add public source paths deliberately.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/GLOSSARY.md
+!/docs/
+!/workflows/
+!/.agents/
+
+# Only reviewed documentation belongs in these trees for now.
+/docs/**
+!/docs/adr/
+!/docs/adr/*.md
+/workflows/**
+!/workflows/*/
+!/workflows/*/CONTEXT.md
+/.agents/**
+!/.agents/skills/
+!/.agents/skills/verify/
+!/.agents/skills/verify/features/
+!/.agents/skills/verify/features/*.md
+!/.agents/skills/verify/SKILL.md
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db*
+*.csv
+*.pdf
+*.html
+*.log
