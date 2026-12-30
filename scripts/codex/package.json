@@ -1,0 +1,8 @@
+{
+  "name": "gov-discovery-codex",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": {
+    "@openai/codex": "0.180.0"
+  }
+}

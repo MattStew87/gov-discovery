@@ -1,9 +1,9 @@
-# Project guide
+# Gov Discovery project guide
 
-Start with [the glossary](GLOSSARY.md) for business terms. Record consequential trade-offs in [design decisions](docs/adr/).
+Start with [business terms](GLOSSARY.md) and [storage decisions](docs/adr/0001-local-storage.md).
 
-- For qualification changes, read [the workflow](workflows/01_qualification/CONTEXT.md).
-- For behavior checks, use [verify](.agents/skills/verify/SKILL.md) and its [feature map](.agents/skills/verify/features/README.md).
-- Keep private inputs, contact details, generated outputs, databases and tokens out of Git. Review every staged patch before publishing.
-- The root ignore list is restrictive. When adding a new source folder, explicitly allow its intended public files and check Git status.
-- Do not send outreach or deploy without explicit authorization.
+- For a full run follow [the screening pipeline](workflows/screening/CONTEXT.md).
+- For individual rules read [qualification](workflows/01_qualification/CONTEXT.md). For relationships and ingestion read [discovery](workflows/02_discovery/CONTEXT.md).
+- For presentation see [the client](public/CONTEXT.md) and [shell](ui/CONTEXT.md).
+- For checks see [verification](.agents/skills/verify/SKILL.md), [tests](tests/CONTEXT.md), [browser journeys](scripts/CONTEXT.md) and [batch commands](_tools/CONTEXT.md).
+- See [setup and privacy](README.md) before running or sharing. Never publish, send outreach or deploy without explicit authorization.

@@ -1,13 +1,10 @@
 # Related companies
 
-## Sub-features
-Related companies with isolated example data.
+## Start
+Open a company from a saved opportunity, then through workspace search.
 
-## How to get to it (user POV)
-Open a related award from Discover, then open Companies directly.
+## Exercise
+Verify award evidence and the return path. Verify that a draft without a recipient has no email action. Look up a synthetic public contact. Check the email link without sending. Edit, close and resume a draft. Preview a simulated Codex revision, reject it, then accept a second suggestion. Save the same profile and reopen the note.
 
-## Driving it with the app
-Verify the same award and recipient on both paths. Return to the saved topic with its filter intact. Draft an introduction without sending it.
-
-## Gotchas
-Current employee counts cannot establish historic project staffing.
+## Check
+Keep a separate draft for each company, recipient and linked opportunity in this tab. A reported employee count cannot establish historical staffing. Verify the editable original survives rejected suggestions and that an unknown address offers copy only.

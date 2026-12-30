@@ -1,0 +1,2 @@
+# Test domain behavior
+Read [the feature map](../.agents/skills/verify/features/README.md). Use isolated databases, synthetic source and PDF fixtures and fake Codex requests. Run `npm test` and inspect failures before testing the browser. Check ingest and revision identity in `discovery.test.mjs`, source parsing in `sources.test.mjs`, qualification in `fit.test.mjs`, and the presentation of evidence and dates in `views.test.mjs`.

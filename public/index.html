@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09090B" />
+    <title>Gov Discovery</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body class="initializing">
+    <a class="skip" href="#workspace">Skip to workspace</a>
+    <!--shell-->
+    <dialog id="fit-help" aria-labelledby="fit-help-title">
+      <form method="dialog" class="dialog-header">
+        <h2 id="fit-help-title">How fit works</h2>
+        <button class="quiet">Close</button>
+      </form>
+      <div class="stack p-4 text-xs">
+        <p>
+          Each possible way to do the work is checked against your skills, project team limit and any stated
+          restrictions. One viable approach can be enough to review a listing.
+        </p>
+        <dl class="stack">
+          <div>
+            <dt>Strong</dt>
+            <dd>Your profile covers the identified skills or you confirmed the work.</dd>
+          </div>
+          <div>
+            <dt>Potential</dt>
+            <dd>
+              A skill, partner or eligibility requirement needs a closer look. Answer a fit question when
+              available.
+            </dd>
+          </div>
+          <div>
+            <dt>Lower fit</dt>
+            <dd>There is little evidence of a match, you ruled it out, or a requirement blocks the work.</dd>
+          </div>
+          <div>
+            <dt>Unrated</dt>
+            <dd>The source lacks a description or closing date. Open the official notice for details.</dd>
+          </div>
+        </dl>
+        <p>
+          Save and Pass organize your list. Neither changes your fit. Always verify eligibility and available
+          staffing before applying.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="editor" aria-labelledby="draft-title"></dialog>
+    <dialog id="finder" aria-label="Search workspace">
+      <label class="field p-3"
+        >Search opportunities and companies<input type="search" id="global-query" autocomplete="off"
+      /></label>
+      <div id="global-results" class="max-h-80 overflow-auto"></div>
+      <form method="dialog" class="row split border-t border-zinc-800 p-2">
+        <small>Enter to open the first result</small><button>Close</button>
+      </form>
+    </dialog>
+    <main id="workspace" tabindex="-1">
+      <div id="notice" hidden role="status" aria-live="polite"></div>
+      <div id="app" aria-busy="true"><p class="empty">Loading your workspace…</p></div>
+    </main>
+    <dialog id="settings" aria-labelledby="settings-title">
+      <div class="dialog-header">
+        <h2 id="settings-title">Workspace settings</h2>
+        <button type="button" data-action="close-settings" class="quiet">Close</button>
+      </div>
+      <div id="settings-tabs" role="group" aria-label="Settings sections">
+        <button type="button" data-panel="company">Company</button>
+        <button type="button" data-panel="sources">Sources</button>
+        <button type="button" data-panel="codex">Codex</button>
+      </div>
+      <p id="settings-notice" role="status" hidden></p>
+      <div id="settings-content"></div>
+    </dialog>
+  </body>
+</html>
